@@ -102,7 +102,7 @@ with st.form(key="curriculo_form", clear_on_submit=False):
     st.header("Informações Pessoais")
     col1, col2 = st.columns(2)
     with col1:
-        nome = st.text_input("Nome Completo *", placeholder="IBSON MICHEL TRINDADE CRUZ")
+        nome = st.text_input("Nome Completo *", placeholder="FULANO DA SILVA")
     with col2:
         email = st.text_input("E-mail *", placeholder="exemplo@email.com")
 
@@ -306,4 +306,5 @@ if submitted:
             file_name=f"Curriculo_{nome.replace(' ', '_')}.docx",
             mime="application/vnd.openxmlformats-officedocument.wordprocessingml.document",
             use_container_width=True
+
         )
